@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Rian & Elly",
+  "description": "Undangan Pernikahan Digital Elegan untuk Rian Adi Saputra & Ellyfiatul Hasanah, lengkap dengan hitung mundur, galeri foto, RSVP, dan ucapan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
